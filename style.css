@@ -1,0 +1,72 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0faff;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ส่วนหัวเว็บไซต์ */
+header {
+    background: linear-gradient(135deg, #8ed8f8, #b9e9ff);
+    color: #24536b;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+/* เนื้อหาเว็บไซต์ */
+section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+section h2 {
+    color: #399bc5;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 15px;
+}
+
+/* หลักสูตร */
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+li {
+    background-color: white;
+    padding: 30px;
+    width: 220px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(80,160,200,0.15);
+    color: #399bc5;
+}
+
+/* ส่วนท้าย */
+footer {
+    background-color: #79bddd;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
